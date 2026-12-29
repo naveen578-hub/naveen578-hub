@@ -25,7 +25,7 @@ while (true) {
 - 🔭 Currently building **RAGGuard** — a production-grade RAG quality/evaluation/reliability platform — and an **AI Quality Engineering Copilot** that turns requirements into traceable, evaluated test cases.
 - 🧠 Production experience with the **Anthropic Claude API** and **OpenAI API** — not demos, shipped features serving 500K+ end users.
 - 🏗️ Spent 6+ years ramping fast across healthcare, IoT, banking, and fintech — taking ownership of a core system from day one, every time.
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/reddyn016/) · naveenkumargouni00@gmail.com · [Portfolio](https://claude.ai/artifact/XRw3X5uBYeH6ziTBTJ4D26)
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/reddyn016/) · naveenkumargouni00@gmail.com · [Portfolio](https://naveen578-hub.github.io)
 
 <br>
 
