@@ -11,7 +11,7 @@
 
 ### Hi, I'm Naveen 👋
 
-Senior Backend Engineer with 7+ years owning core systems end-to-end — distributed pipelines, multi-region disaster recovery, and production AI-powered features shipped to 500K+ users across 15 countries. Deep in PostgreSQL and AWS infrastructure; increasingly focused on building and operating Retrieval-Augmented Generation (RAG) systems.
+Senior Backend Engineer with 6+ years owning core systems end-to-end — distributed pipelines, multi-region disaster recovery, and production AI-powered features shipped to 500K+ users across 15 countries. Deep in PostgreSQL and AWS infrastructure; increasingly focused on building and operating Retrieval-Augmented Generation (RAG) systems.
 
 ```
 while (true) {
