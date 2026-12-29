@@ -21,6 +21,7 @@ while (true) {
 }
 ```
 
+- 💼 Software Engineer at **Evernorth Health Services** (development and test automation); previously Mid-Senior Developer at **UPS**.
 - 🔭 Currently building **RAGGuard** — a production-grade RAG quality/evaluation/reliability platform — and an **AI Quality Engineering Copilot** that turns requirements into traceable, evaluated test cases.
 - 🧠 Production experience with the **Anthropic Claude API** and **OpenAI API** — not demos, shipped features serving 500K+ end users.
 - 🏗️ Spent 6+ years ramping fast across healthcare, IoT, banking, and fintech — taking ownership of a core system from day one, every time.
