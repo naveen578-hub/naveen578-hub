@@ -24,7 +24,7 @@ while (true) {
 - 🔭 Currently building **RAGGuard** — a production-grade RAG quality/evaluation/reliability platform — and an **AI Quality Engineering Copilot** that turns requirements into traceable, evaluated test cases.
 - 🧠 Production experience with the **Anthropic Claude API** and **OpenAI API** — not demos, shipped features serving 500K+ end users.
 - 🏗️ Spent 7 years ramping fast across healthcare, IoT, banking, and fintech — taking ownership of a core system from day one, every time.
-- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/reddyn016/) · naveenkumargouni00@gmail.com · [Portfolio](https://claude.ai/artifact/TGqysLysJ43hJvsCzYfgt6)
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/reddyn016/) · naveenkumargouni00@gmail.com · [Portfolio](https://claude.ai/artifact/XRw3X5uBYeH6ziTBTJ4D26)
 
 <br>
 
@@ -50,6 +50,18 @@ FastAPI + React/TypeScript + PostgreSQL/Redis/ChromaDB, built in phases with eve
 Generates traceable, schema-validated test cases from uploaded requirements, with a citation-verification guardrail that overwrites any model-claimed source with the real retrieved chunk. Ships requirements traceability, duplicate/conflict detection, requirement-change impact analysis, and test-health/flakiness analytics behind JWT auth/RBAC and PII masking. 94 backend tests, a 21-check Playwright e2e suite, zero-violation accessibility audit across 14 views.
 
 `FastAPI` `RAG` `JWT/RBAC` `Playwright` `Docker`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔀 [LLM Gateway](https://github.com/naveen578-hub/llm-gateway)
+**One proxy for every LLM call, with team budgets, rate limits & provider failover**
+
+An OpenAI-compatible API in front of Claude, OpenAI, and Ollama. When a provider fails, a circuit breaker skips it and the next one answers; streams fail over until the first chunk. Per-team budgets and rate limits run as atomic Redis Lua scripts, so parallel requests can't overspend. Includes OpenTelemetry traces, Prometheus metrics, a 13-panel Grafana dashboard, 48 tests, and a demo that needs no API keys.
+
+`FastAPI` `Redis/Lua` `OpenTelemetry` `Prometheus` `Grafana` `Docker`
 
 </td>
 </tr>
